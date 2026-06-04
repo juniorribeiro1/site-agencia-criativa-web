@@ -9,24 +9,24 @@
 </head>
 
 <body>
-    <header>
-        <h1>Agência Criativa Web</h1>
-        <nav class="menu">
-            <a href="#sobre">Sobre nós</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#depoimentos">Depoimentos</a>
-            <a href="#contatos">Contatos</a>
+    <header class="header">
+        <h1 class="header__titulo">Agência Criativa Web</h1>
+        <nav class="header__menu">
+            <a class="header__link" href="#sobre">Sobre nós</a>
+            <a class="header__link" href="#servicos">Serviços</a>
+            <a class="header__link" href="#depoimentos">Depoimentos</a>
+            <a class="header__link" href="#contatos">Contatos</a>
         </nav>
     </header>
     <main>
         <section class="hero">
-            <h2> Transformamos ideias em experiências digitais</h2>
-            <p>Sites modernos para impulsionar seu negocio</p>
-            <button type="button">Solicitar orçamento</button>
+            <h2 class="hero__titulo"> Transformamos ideias em experiências digitais</h2>
+            <p class="hero__descricao">Sites modernos para impulsionar seu negocio</p>
+            <button class="hero__botao" type="button">Solicitar orçamento</button>
         </section>
         <section class="sobre" id="sobre">
-            <h2>Sobre nós</h2>
-            <p> Somos uma agência especializada em desenvolvimento web e design digital.
+            <h2 class="sobre__titulo">Sobre nós</h2>
+            <p class="sobre__descricao"> Somos uma agência especializada em desenvolvimento web e design digital.
                 Criamos sites modernos, responsivos e focados em proporcionar a melhor
                 experiência para os usuários, ajudando empresas a fortalecer sua presença
                 online e alcançar novos clientes.
@@ -34,25 +34,25 @@
         </section>
 
         <section class="servicos" id="servicos">
-            <h2>Serviços</h2>
-            <p> Oferecemos criação de sites institucionais, landing pages, lojas virtuais,
+            <h2 class="servicos__titulo">Serviços</h2>
+            <p class="servicos__descricao"> Oferecemos criação de sites institucionais, landing pages, lojas virtuais,
                 otimização para mecanismos de busca (SEO), identidade visual e soluções
                 personalizadas para negócios de diferentes segmentos.
             </p>
-            <div class="cards">
+            <div class="servicos__cards">
                 <article class="card">
-                    <h3>Criação de sites</h3>
-                    <p>Sites modernos e responsivos</p>
+                    <h3 class="card__titulo">Criação de sites</h3>
+                    <p class="card__descricao">Sites modernos e responsivos</p>
                 </article>
 
                 <article class="card">
-                    <h3>SEO</h3>
-                    <p>Melhore sua posição nos mecanismos de busca</p>
+                    <h3 class="card__titulo">SEO</h3>
+                    <p class="card__descricao">Melhore sua posição nos mecanismos de busca</p>
                 </article>
 
                 <article class="card">
-                    <h3>Design Digital</h3>
-                    <p>Interfaces bonitas e intuitivas</p>
+                    <h3 class="card__titulo">Design Digital</h3>
+                    <p class="card__descricao">Interfaces bonitas e intuitivas</p>
                 </article>
             </div>
 
@@ -62,47 +62,50 @@
         </section>
 
         <section class="depoimentos" id="depoimentos">
-            <h2>Depoimentos</h2>
+            <h2 class="depoimentos__titulo">Depoimentos</h2>
 
-            <p>
+            <p class="depoimentos__paragrafo">
                 "A Agência Criativa Web transformou completamente nossa presença digital.
                 O novo site aumentou o número de contatos e trouxe mais credibilidade para
                 nossa empresa." — Carlos Silva
             </p>
 
-            <p>
+            <p class="depoimentos__paragrafo">
                 "Profissionais extremamente competentes e comprometidos com os resultados.
                 Recomendo para qualquer empresa que queira crescer na internet." — Ana Souza
             </p>
 
         </section>
 
-        <section class="contatos" id="contatos">
-            <h2>Contatos</h2>
-            <p> Entre em contato conosco para solicitar um orçamento ou esclarecer dúvidas.
+        <section class="contato" id="contatos">
+            <h2 class="contato__titulo">Contatos</h2>
+            <p class="contato__descricao"> Entre em contato conosco para solicitar um orçamento ou esclarecer dúvidas.
                 Nossa equipe está pronta para ajudar você a transformar suas ideias em
                 projetos digitais de sucesso.
             </p>
 
-            <form class="form">
-                <label for="nome">Nome</label>
-                <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+            <form class="contato__formulario">
+                <div class="formulario"> 
+                    <label class="formulario__label" for="nome">Nome</label>
+                    <input class="formulario__input" type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
 
-                <label for="tel">Telefone</label>
-                <input type="tel" id="tel" name="telefone" placeholder="Digite seu telefone" required>
+                    <label class="formulario__label" for="tel">Telefone</label>
+                    <input class="formulario__input" type="tel" id="tel" name="telefone" placeholder="Digite seu telefone" required>
 
-                <label for="mensagem">Mensagem</label>
-                <textarea rows="5" name="mensagem" id="mensagem" placeholder="Como podemos ajudar ?" required></textarea>
+                    <label class="formulario__label" for="mensagem">Mensagem</label>
+                    <textarea class="formulario__textarea" rows="5" name="mensagem" id="mensagem" placeholder="Como podemos ajudar ?"
+                        required></textarea>
 
-                <button type="submit" id="btn">Enviar</button>
+                    <button class="formulario__botao" type="submit" id="btn">Enviar</button>
+                </div>
 
             </form>
         </section>
 
 
     </main>
-    <footer>
-        <p>© 2026 Agência Criativa Web</p>
+    <footer class="footer">
+        <p class="footer__copyright">© 2026 Agência Criativa Web</p>
 
     </footer>
 
