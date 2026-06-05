@@ -1,0 +1,24 @@
+.sobre,
+.servicos,
+.depoimentos,
+.contato {
+    padding: 5rem 2rem;
+}
+
+.sobre,
+.servicos,
+.depoimentos,
+.contato,
+.header {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.servicos__titulo,
+.depoimentos__titulo,
+.contato__titulo,
+.hero__titulo,
+.sobre__titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}

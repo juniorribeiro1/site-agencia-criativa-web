@@ -1,0 +1,50 @@
+@use 'variaveis';
+
+.servicos__cards {
+    display: flex;
+    gap: 2rem;
+
+}
+
+.card {
+    background-color: #1E1E1E;
+    padding: 1rem;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 700px;
+
+    &__input {
+        padding: 1rem;
+        border-radius: variaveis.$borda-botao;
+        border: none;
+
+    }
+
+    &__textarea {
+        padding: 1rem;
+        border-radius: variaveis.$borda-botao;
+        border: none;
+    }
+
+    &__botao {
+        background-color: #2563EB;
+        color: white;
+        border: none;
+        padding: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+
+    }
+}
+
+@media (max-width: 768px) {
+    .servicos__cards {
+        flex-direction: column;
+    }
+}
